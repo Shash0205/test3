@@ -1,11 +1,9 @@
-ABC.exe:main.o big.o fact.o add.o
-	gcc -o ABC.exe main.o big.o fact.o add.o
+ZXC.exe:palindrome.o swap.o main.o
+	gcc -o ZXC.exe palindrome.o swap.o main.o
 
+palindrome.o:palindrome.c
+	gcc -c palindrome.c
+swap.o:swap.c
+	gcc -c swap.c
 main.o:main.c
-	gcc -c main.c
-big.o:big.c
-	gcc -c big.c
-fact.o:fact.c
-	gcc -c fact.c
-add.o:add.c
-	gcc -c add.c   	
+	gcc -c main.c	

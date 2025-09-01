@@ -1,5 +1,4 @@
-main() {
-	fibonacci ();
-	biggest();
-        factorial();
+main (){
+	palindrome();
+	swap();
 }	
